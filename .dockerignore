@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+.Python
+venv/
+.venv
+.git
+.gitignore
+*.md
+data/games.json
+data/achievements.json
+.pytest_cache
+.coverage
+htmlcov/
